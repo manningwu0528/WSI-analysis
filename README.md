@@ -1,5 +1,9 @@
+# READ ME
+
+## Pipeline
 ![Pipeline](Flow_Chart.jpg)
 
+## Structure
 ```
 README.md # user document
 
