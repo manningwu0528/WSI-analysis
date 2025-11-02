@@ -1,3 +1,5 @@
+![Pipeline](Flow Chart.jpg)
+
 ```
 README.md # user document
 
